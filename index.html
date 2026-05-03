@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Hon. Nyakenya Johannes Keah Ruai - Minister of Information for Unity State, women's rights advocate, and peacebuilder in South Sudan. Join the movement for transparency and progress.">
+  <meta name="keywords" content="Nyakenya Johannes, South Sudan, Unity State, women leadership, peacebuilding, information minister, South Sudan politics">
+  <meta name="author" content="Hon. Nyakenya Johannes Keah Ruai">
+  <meta property="og:title" content="Hon. Nyakenya Johannes | Minister of Information | Peace & Progress">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Serving the people of Unity State with integrity, transparency, and a commitment to lasting peace.">
+  <title>Hon. Nyakenya Johannes | Minister of Information, Unity State</title>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- AOS Scroll Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress-container">
+  <div class="progress-bar" id="progressBar"></div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <div class="container nav-container">
+    <div class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></div>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#commitment">My Commitment</a>
+      <a href="#advocacy">Advocacy</a>
+      <a href="#journey">Journey</a>
+      <a href="#impact">Impact</a>
+      <a href="#media">Media</a>
+      <a href="#movement">Movement</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION WITH IMAGE -->
+<section id="home" class="hero">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <h1>
+      HON. NYAKENYA JOHANNES KEAH RUAI
+      <span>Minister of Information, Unity State | Women & Peace Advocate</span>
+    </h1>
+    <div class="hero-mission" id="heroMission"></div>
+    <div class="hero-buttons">
+      <a href="#movement" class="btn btn-primary">
+        Support Our Work <i class="fas fa-arrow-right"></i>
+      </a>
+      <a href="#contact" class="btn btn-outline" style="border-color:white; color:white;">
+        Contact Ministry <i class="fas fa-chevron-down"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- MY COMMITMENT -->
+<section id="truth" data-aos="fade-up">
+  <div class="container">
+    <h2>Peace, Transparency, and Progress for Unity State</h2>
+    <div style="max-width: 800px; margin: 2rem 0;">
+      <p style="font-size: 1.2rem; margin-bottom: 1rem;">I am committed to building a Unity State where every citizen feels safe, every voice is heard, and every girl can dream of a future without fear.</p>
+      <p>As Minister of Information, my duty is to ensure transparency between the government and the people. But beyond that, as a woman and a mentor, I am dedicated to uplifting the next generation of female leaders. The peace we seek is not just the absence of war—it is the presence of justice, opportunity, and hope.</p>
+    </div>
+    <div style="background: var(--blue-soft); padding: 1.5rem; border-radius: 16px; border-left: 4px solid var(--blue-primary);">
+      <i class="fas fa-quote-left" style="color: var(--blue-primary); margin-right: 10px;"></i>
+      <strong>"The future of South Sudan will be written by those who prioritize peace, education, and economic opportunity over conflict." — Hon. Nyakenya Johannes</strong>
+    </div>
+  </div>
+</section>
+
+<!-- CURRENT ADVOCACY -->
+<section id="advocacy" style="background: var(--gray-50);" data-aos="fade-up">
+  <div class="container">
+    <h2>FOR THE WOMEN AND GIRLS OF SOUTH SUDAN</h2>
+    <p class="section-subhead">Our Vision. Your Voice. Let's Build Together.</p>
+    <div class="campaigns-grid">
+      <div class="card" style="padding: 1.5rem;">
+        <i class="fas fa-female" style="font-size: 2.5rem; color: var(--blue-primary); margin-bottom: 1rem;"></i>
+        <h3>Women in Leadership Petition</h3>
+        <p>Demanding 35% representation for women in all levels of government and peace negotiations.</p>
+        <div class="signature-count" id="signatureCount">8450</div>
+        <button class="btn btn-primary" onclick="signPetition()">Add Your Voice <i class="fas fa-arrow-right"></i></button>
+      </div>
+      <div class="card" style="padding: 1.5rem;">
+        <i class="fas fa-hand-holding-heart" style="font-size: 2.5rem; color: var(--blue-primary); margin-bottom: 1rem;"></i>
+        <h3>Bentiu Peace Dialogue</h3>
+        <p><strong>May 20, 2026 | Bentiu Civic Center</strong></p>
+        <p>Topic: "Community-Led Reconciliation: Healing Unity State After Conflict"</p>
+        <button class="btn btn-outline" onclick="alert('RSVP confirmed! We will contact you with details.')">RSVP Now →</button>
+      </div>
+      <div class="card" style="padding: 1.5rem;">
+        <i class="fas fa-chalkboard-user" style="font-size: 2.5rem; color: var(--blue-primary); margin-bottom: 1rem;"></i>
+        <h3>Me4Her Mentorship Program</h3>
+        <p>Every Thursday | Empowering young girls through education and leadership training</p>
+        <button class="btn btn-outline" onclick="alert('Mentorship session details sent to your email!')">Join Session →</button>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 2rem;">
+      <a href="#movement" class="btn btn-primary">Join the Movement <i class="fas fa-users"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- MY JOURNEY (Timeline) -->
+<section id="journey" data-aos="fade-up">
+  <div class="container">
+    <h2>A Journey of Service and Sacrifice</h2>
+    <p class="section-subhead">From humanitarian mentor to Minister of Information — my path in service to South Sudan</p>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>2019</h3>
+        <p><strong>Humanitarian Beginnings</strong><br>Worked in humanitarian logistics and became a mentor for young girls through the Me4Her program, focusing on gender-based violence prevention.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>2021</h3>
+        <p><strong>Appointed to Unity State Legislative Assembly</strong><br>Became the youngest member of the assembly, giving a voice to children and women in legislation.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>2023</h3>
+        <p><strong>Minister of Information, Unity State</strong><br>Appointed to lead the Ministry of Information, Communication, and Technology, committed to transparency and accountability.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Present</h3>
+        <p><strong>Championing Peace and Infrastructure</strong><br>Leading the rehabilitation of the Unity Oilfield–Rubkona road and advocating for civilian protection.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP IMPACT (Animated Counters) -->
+<section id="impact" style="background: var(--gray-50);" data-aos="fade-up">
+  <div class="container">
+    <h2 style="text-align: center;">Delivering Results for Unity State</h2>
+    <p style="text-align: center;" class="section-subhead">Measurable impact through transparent governance</p>
+    <div class="stats-grid">
+      <div class="stat-item"><div class="stat-number"><span class="counter" data-target="5">0</span>+</div><div class="stat-label">Infrastructure Projects Completed</div></div>
+      <div class="stat-item"><div class="stat-number"><span class="counter" data-target="50000">0</span>+</div><div class="stat-label">Citizens Reached via Media</div></div>
+      <div class="stat-item"><div class="stat-number"><span class="counter" data-target="8">0</span></div><div class="stat-label">Counties Served</div></div>
+      <div class="stat-item"><div class="stat-number"><span class="counter" data-target="100">0</span>%</div><div class="stat-label">Transparency Commitment</div></div>
+    </div>
+    <div class="engagement-grid" style="margin-top: 3rem;">
+      <div class="card" style="padding: 1.5rem; text-align: center;">
+        <i class="fas fa-road" style="font-size: 2rem; color: var(--blue-primary);"></i>
+        <h3>Rubkona Road Rehabilitation</h3>
+        <p>15km of vital trade route restored, boosting local economy and security response times</p>
+      </div>
+      <div class="card" style="padding: 1.5rem; text-align: center;">
+        <i class="fas fa-shield-alt" style="font-size: 2rem; color: var(--blue-primary);"></i>
+        <h3>Civilian Protection</h3>
+        <p>Deployed security forces to Bentiu IDP camp and Ruweng to restore calm and protect civilians</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEDIA & STATEMENTS -->
+<section id="media" data-aos="fade-up">
+  <div class="container">
+    <h2>On the Issues That Matter</h2>
+    <p class="section-subhead">Recent press coverage and official statements from the Ministry of Information</p>
+    <div class="news-grid">
+      <div class="card"><div class="image-wrapper"><img src="three.jpg"press conference"></div><div class="card-content" style="padding: 1.5rem;"><h3>"Unity State Minister Condemns Abiemnhom Attack, Deploys Troops"</h3><p style="color: var(--gray-600);">South Sudan Broadcasting Corporation — March 2026</p><a href="#" style="color: var(--blue-primary); font-weight: 600; text-decoration: none;">Read more →</a></div></div>
+      <div class="card"><div class="image-wrapper"><img src="two.jpg" alt="road inauguration"></div><div class="card-content" style="padding: 1.5rem;"><h3>Rubkona–Unity Oilfield Road Inaugurated: 'A Lifeline for Our People'</h3><p style="color: var(--gray-600);">Radio Tamazuj — March 2026</p><a href="#" style="color: var(--blue-primary); font-weight: 600; text-decoration: none;">Read more →</a></div></div>
+      <div class="card"><div class="image-wrapper"><img src="one.jpg" alt="women empowerment"></div><div class="card-content" style="padding: 1.5rem;"><h3>"Youngest MP Turned Minister: Nyakenya's Journey Inspires a Generation"</h3><p style="color: var(--gray-600);">Africa Women in Power — January 2026</p><a href="#" style="color: var(--blue-primary); font-weight: 600; text-decoration: none;">Listen →</a></div></div>
+    </div>
+    <div style="margin-top: 2rem; padding: 1rem; background: var(--gray-50); border-radius: 12px; text-align: center;">
+      <i class="fas fa-envelope"></i> Media inquiries: <strong>press@unitystate.gov.ss</strong> | Press kit available upon request
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY SECTION with Lightbox -->
+<section id="gallery" style="background: var(--gray-50);" data-aos="fade-up">
+  <div class="container">
+    <h2>Moments of Leadership</h2>
+    <p class="section-subhead">Community engagement, peace dialogues, and women's empowerment initiatives</p>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item"><img src="seven.jpg" alt="Minister Nyakenya at community event"></div>
+      <div class="gallery-item"><img src="six.jpg" alt="Road inauguration ceremony"></div>
+      <div class="gallery-item"><img src="five.jpg" alt="Mentorship session with young girls"></div>
+      <div class="gallery-item"><img src="four.jpg" alt="Peace dialogue in Bentiu"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" data-aos="fade-up">
+  <div class="container">
+    <h2>Voices from Unity State</h2>
+    <div class="testimonials-grid">
+      <div class="card" style="padding: 2rem;"><i class="fas fa-quote-left" style="color: var(--blue-primary); opacity: 0.5; font-size: 1.8rem;"></i><p style="margin: 1rem 0;">"Minister Nyakenya gave us hope when we felt abandoned. Her swift action after the Bentiu clashes saved lives."</p><h4>— Ayen Majok, Bentiu IDP Camp Resident</h4></div>
+      <div class="card" style="padding: 2rem;"><i class="fas fa-quote-left" style="color: var(--blue-primary); opacity: 0.5; font-size: 1.8rem;"></i><p style="margin: 1rem 0;">"She is proof that young women can lead. Her mentorship changed my path — I'm now studying journalism because of her."</p><h4>— Nyadin Chol, University of Juba Student</h4></div>
+      <div class="card" style="padding: 2rem;"><i class="fas fa-quote-left" style="color: var(--blue-primary); opacity: 0.5; font-size: 1.8rem;"></i><p style="margin: 1rem 0;">"The Rubkona road project has transformed our market. Trade is flowing again. Minister Nyakenya keeps her promises."</p><h4>— James Puok, Rubkona Trader</h4></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN THE MOVEMENT SECTION -->
+<section id="movement" style="background: linear-gradient(135deg, var(--blue-soft) 0%, var(--white) 100%);" data-aos="fade-up">
+  <div class="container">
+    <h2 style="text-align: center;">Join the Movement for a Better Unity State</h2>
+    <p style="text-align: center; margin-bottom: 2rem;">Be part of the change. Your voice matters.</p>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+      <div class="card" style="padding: 2rem;">
+        <h3><i class="fas fa-envelope"></i> Email Updates</h3>
+        <p>Get updates on ministry news, peace initiatives, and community events</p>
+        <input type="email" id="emailSignup" placeholder="Your email address" style="width: 100%; margin: 1rem 0;">
+        <button class="btn btn-primary" onclick="emailSignup()">Subscribe →</button>
+      </div>
+      <div class="card" style="padding: 2rem;">
+        <h3><i class="fas fa-file-signature"></i> Sign the Petition</h3>
+        <p>Add your name to demand 35% women's representation in government</p>
+        <div class="signature-count" id="petitionCount">8,450</div>
+        <button class="btn btn-primary" onclick="signPetition()">Sign Now →</button>
+      </div>
+      <div class="card" style="padding: 2rem;">
+        <h3><i class="fas fa-hands-helping"></i> Partner With Us</h3>
+        <p>NGOs and community organizations: collaborate on peacebuilding initiatives</p>
+        <button class="btn btn-outline" onclick="alert('Thank you for your interest! Our team will contact you about partnership opportunities.')">Partner →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT & SUPPORT -->
+<section id="contact" style="background: var(--gray-50);" data-aos="fade-up">
+  <div class="container">
+    <div class="contact-wrapper">
+      <div>
+        <h2>Connect With Hon. Nyakenya Johannes</h2>
+        <p>Direct contact for media inquiries, speaking requests, and partnership opportunities.</p>
+        <div style="margin-top: 2rem;">
+          <p><i class="fas fa-envelope" style="color: var(--blue-primary); width: 30px;"></i> info@nyakenya.org</p>
+          <p><i class="fas fa-phone-alt" style="color: var(--blue-primary); width: 30px;"></i> +211 912 345 678</p>
+          <p><i class="fas fa-map-marker-alt" style="color: var(--blue-primary); width: 30px;"></i> Bentiu, Unity State, South Sudan</p>
+          <p><i class="fab fa-twitter" style="color: var(--blue-primary); width: 30px;"></i> @NyakenyaKeah</p>
+          <p><i class="fab fa-instagram" style="color: var(--blue-primary); width: 30px;"></i> @Hon.Nyakenya</p>
+        </div>
+        <div style="margin-top: 2rem; background: var(--white); padding: 1rem; border-radius: 12px;">
+          <strong>Ministry of Information:</strong> press@unitystate.gov.ss<br>
+          <strong>Speaking Requests:</strong> speaking@nyakenya.org
+        </div>
+      </div>
+      <div class="card" style="padding: 2rem;">
+        <form id="contactForm">
+          <input type="text" placeholder="Full Name" required>
+          <input type="email" placeholder="Email Address" required>
+          <select style="padding: 14px; border-radius: 14px; border: 1px solid var(--gray-100); font-family: inherit;">
+            <option>General Inquiry</option>
+            <option>Speaking Request</option>
+            <option>Media Inquiry</option>
+            <option>Partnership Opportunity</option>
+          </select>
+          <textarea rows="4" placeholder="Your message"></textarea>
+          <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section style="background: linear-gradient(135deg, var(--black) 0%, var(--blue-primary) 100%); color: white; text-align: center; padding: 70px 20px;">
+  <div class="container">
+    <h2 style="color: white; background: none;">Building Unity State's Future Together</h2>
+    <p style="margin-bottom: 2rem; font-size: 1.2rem;">Peace. Transparency. Progress. Join the movement.</p>
+    <a href="#movement" class="btn btn-primary" style="background: white; color: var(--blue-primary);">Support Our Mission</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Hon. Nyakenya Johannes Keah Ruai — Ministry of Information, Unity State. All rights reserved.<br>Integrity | Transparency | Service | Peace for All</p>
+</footer>
+
+<div id="lightbox" class="lightbox">
+  <span class="close-lightbox">&times;</span>
+  <img id="lightboxImg" src="" alt="Enlarged view">
+</div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
